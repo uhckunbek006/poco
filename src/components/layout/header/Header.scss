@@ -1,0 +1,63 @@
+#header {
+  padding: 30px 0;
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+
+    img {
+      width: 160px;
+      height: 100%;
+      object-fit: contain;
+    }
+    &--nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      &__input {
+        display: flex;
+        align-items: center;
+        width: 320px;
+        height: 60px;
+
+        input {
+          padding-left: 15px;
+          border: none;
+          width: 90%;
+          height: 100%;
+          font-size: clamp(12px, 3vw, 22px);
+          &::placeholder {
+            color: #29293033;
+          }
+        }
+        a {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 40px;
+          height: 40px;
+          font-size: clamp(12px, 3vw, 20px);
+          background: #10b981;
+          color: white;
+          border-radius: 5px;
+        }
+      }
+      &__btn1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 229px;
+        height: 60px;
+        border: 2px solid #10b981;
+        a {
+          color: #10b981;
+        }
+        button {
+          font-weight: 500;
+          font-size: 16px;
+        }
+      }
+    }
+  }
+}
